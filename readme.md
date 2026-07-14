@@ -26,7 +26,7 @@ This project demonstrates practical data cleaning, feature engineering, statisti
 - NumPy
 - Matplotlib
 - Jupyter Notebook
-- Power BI
+
 
 ---
 
@@ -101,19 +101,6 @@ The following visualizations were created using Matplotlib:
 
 ---
 
-## 📊 Power BI Dashboard
-
-The cleaned dataset was exported and used to build an interactive Power BI dashboard.
-
-Dashboard includes:
-
-- KPI Cards
-- Category Analysis
-- Rating Analysis
-- Install Analysis
-- Free vs Paid Analysis
-- Content Rating Distribution
-- Interactive Filters (Slicers)
 
 ---
 
